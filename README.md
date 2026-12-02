@@ -100,6 +100,7 @@ Curated resources for mathematics, physics, computer science. See [tree](tree), 
 - **Introduction to Analytic Number Theory** — Tom Apostol
 - **An Introduction to the Circle Method** — M. Ram Murty
 - **Number Theory in the Spirit of Ramanujan** — Bruce Berndt
+- **The Riemann Hypothesis: A Resource for the Afficionado and Virtuoso Alike** — Peter Borwein, Stephen Choi, Brendan Rooney, Andrea Weirathmueller
 - **Hilbert's Tenth Problem** — M. Ram Murty, Brandon Fodden
 
 ### Topology
